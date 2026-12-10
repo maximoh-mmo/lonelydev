@@ -30,3 +30,8 @@ dist-ssr
 
 # Admin directory (local only)
 admin/
+
+# Cloudflare Wrangler local state & secrets
+.wrangler/
+.dev.vars
+.dev.vars.*

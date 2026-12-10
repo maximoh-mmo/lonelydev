@@ -31,7 +31,7 @@ export default [
     },
   },
   {
-    files: ['scripts/**/*.js', 'scratch/**/*.js', 'vite.config.js'],
+    files: ['scripts/**/*.js', 'scratch/**/*.js', 'workers/**/*.js', 'vite.config.js'],
     languageOptions: { globals: globals.node },
   },
 ]
