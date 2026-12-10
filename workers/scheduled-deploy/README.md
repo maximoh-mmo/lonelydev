@@ -46,4 +46,4 @@ curl "http://localhost:8787/__scheduled?cron=43+5+*+*+MON,FRI"
 
 ## After Deploying
 
-Once the Worker is deployed and verified in Cloudflare Dashboard (**Workers & Pages → lonelydev-scheduled-deploy → Logs / Triggers**), remove the `schedule:` block from `.github/workflows/scheduled-build.yml` (keeping `workflow_dispatch:` for manual runs) so GitHub Actions does not trigger a second delayed rebuild.
+Once the Worker is deployed and verified in Cloudflare Dashboard (**Workers & Pages → lonelydev → Logs / Triggers**), remove the `schedule:` block from `.github/workflows/scheduled-build.yml` (keeping `workflow_dispatch:` for manual runs) so GitHub Actions does not trigger a second delayed rebuild.
