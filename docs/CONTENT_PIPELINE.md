@@ -54,13 +54,11 @@ write many files. Review, validate, and commit desired output before a native
 Cloudflare build. Only English-source to German output is supported by this
 runner, preventing a language flag from overwriting English sources.
 
-The existing Friday workflow explicitly runs `npm run translate && npm run
-build` to retain its previous behavior after making ordinary builds safe.
-It then triggers the existing deployment hook. Translation output made only
-inside that disposable runner is not committed and cannot reach a native
-Cloudflare rebuild from Git. This pre-existing limitation needs a separate,
-deliberate deployment decision if scheduled translations must be persisted;
-the patch adds no deployment system and changes no Cloudflare settings.
+Scheduled production rebuilds are triggered by the Cloudflare Worker in
+`workers/scheduled-deploy/`, which calls the Cloudflare Pages Deploy Hook on a
+Monday/Friday UTC Cron Trigger (`43 5 * * MON,FRI`). Cloudflare Pages builds
+directly from `main` without running `npm run translate`, so generate and commit
+desired German translations locally before scheduled posts go live.
 
 ## Remaining baseline lint failures
 
