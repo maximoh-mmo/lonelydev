@@ -1,6 +1,19 @@
 import { visiblePosts } from './post-visibility.js';
 
 export const allPosts = [
+  { id: 'website3', date: '2027-02-01', status: 'scheduled' },
+  { id: 'ashlar5', date: '2027-01-29', status: 'scheduled' },
+  { id: 'ashlar4', date: '2027-01-25', status: 'scheduled' },
+  { id: 'ashlar3', date: '2027-01-22', status: 'scheduled' },
+  { id: 'ashlar2', date: '2027-01-18', status: 'scheduled' },
+  { id: 'ashlar1', date: '2027-01-15', status: 'scheduled' },
+  { id: 'ggg3', date: '2027-01-11', status: 'scheduled' },
+  { id: 'ggg2', date: '2027-01-08', status: 'scheduled' },
+  { id: 'ggg1', date: '2027-01-04', status: 'scheduled' },
+  { id: 'achi4', date: '2027-01-01', status: 'scheduled' },
+  { id: 'ivysim3', date: '2026-12-28', status: 'scheduled' },
+  { id: 'ivysim2', date: '2026-12-25', status: 'scheduled' },
+  { id: 'ivysim1', date: '2026-12-21', status: 'scheduled' },
   { id: 'achi3', date: '2026-12-18', status: 'scheduled' },
   { id: 'achi2', date: '2026-12-14', status: 'scheduled' },
   { id: 'achi1', date: '2026-12-11', status: 'scheduled' },
