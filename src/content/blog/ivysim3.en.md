@@ -84,4 +84,4 @@ On Windows CI, `godot-cpp` builds against the static C runtime (`/MT`), while `S
 
 ## Up Next
 
-With **Ivy Sim** packaged as a clean, open C++17 Godot addon, our next post returns briefly to **Achi** for its final pre-launch sprint—covering store compliance, anti-bypass ad pacing, and the jump toward setting up a one-person indie studio in Germany.
+With **Ivy Sim** packaged as a clean, open C++17 Godot addon, our next two posts take a quick detour into **[LearnRust](https://learnrust.maxheinze.com)**—a zero-dependency interactive Rust learning platform built to run on any device, even without a local `rustc` toolchain—before returning to **Achi** for its final pre-launch sprint.

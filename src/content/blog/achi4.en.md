@@ -2,7 +2,7 @@
 id: achi4
 title: "📱 Shipping Ready: App Store Compliance, Anti-Bypass Ad Pacing & Preparing a Solo Studio in Germany"
 seoTitle: "Shipping Ready App Store Compliance Anti Bypass Ad Pacing and Preparing a Solo Studio in Germany"
-date: "2027-01-01"
+date: "2027-01-08"
 category: "Game Dev"
 summary: "Covers the final engineering stretch turning Achi from a playable prototype into a store-certifiable mobile build—offline legal disclosures, IAP restore flows, restart-proof ad pacing, responsive landscape reflow, and preparing to operate as a one-person indie studio in Germany."
 project: "Achi"

@@ -2,7 +2,7 @@
 id: ashlar4
 title: "📎 Immutable Communication Audit Logs & Self-Hosted Attachments in Rust"
 seoTitle: "Immutable Communication Audit Logs and Self Hosted Attachments in Rust"
-date: "2027-01-25"
+date: "2027-02-01"
 category: "Software Engineering"
 summary: "Breaks down Ashlar PM Milestone 5: append-only communication audit trails for comments and board notes, privacy-filtered @mentions, a path-traversal-proof LocalFsStorage attachment backend, and compensating rollback hardening."
 project: "Ashlar PM"

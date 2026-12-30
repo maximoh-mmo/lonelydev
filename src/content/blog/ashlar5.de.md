@@ -2,7 +2,7 @@
 id: ashlar5
 title: "🔔 Sichere Outbound-Webhooks in Rust: AES-256-GCM-Secrets, SSRF-Abwehr & ein transaktionaler Outbox-Worker"
 seoTitle: "Sichere Outbound Webhooks in Rust AES 256 GCM Secrets SSRF Abwehr und ein transaktionaler Outbox Worker"
-date: "2027-01-29"
+date: "2027-02-05"
 category: "Software Engineering"
 summary: "Analysiert Ashlar PM Meilenstein 6: Verschlüsselung gespeicherter Webhook-URLs und Signing-Keys mit AES-256-GCM, SSRF-Abwehr bei Validierung und DNS-Auflösung, Isolation vertraulicher Boards sowie Zustellung über einen PostgreSQL-SKIP-LOCKED-Outbox-Worker."
 project: "Ashlar PM"

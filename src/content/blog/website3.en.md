@@ -2,7 +2,7 @@
 id: website3
 title: "⏱️ When GitHub Actions Cron Runs 12 Hours Late: Migrating Scheduled Static Builds to Cloudflare Workers"
 seoTitle: "When GitHub Actions Cron Runs 12 Hours Late Migrating Scheduled Static Builds to Cloudflare Workers"
-date: "2027-02-01"
+date: "2027-02-08"
 category: "Software Engineering"
 summary: "Diagnoses why maxheinze.com's GitHub Actions scheduled deploys drifted to 8–12 hour delays even at off-minute cron offsets, replaces the workflow with a cron-only Cloudflare Worker, and documents two subtle Cloudflare gotchas: SUN=1..SAT=7 cron numbering and wrangler deploy wiping dashboard plaintext variables."
 project: "Portfolio"

@@ -2,7 +2,7 @@
 id: ggg1
 title: "🏛️ Aufbau eines Ein-Personen-Studios in Deutschland: Einfache, sichere Dokumentation ohne Enterprise-Ballast"
 seoTitle: "Aufbau eines Ein Personen Studios in Deutschland Einfache sichere Dokumentation ohne Enterprise Ballast"
-date: "2027-01-04"
+date: "2027-01-11"
 category: "Software Engineering"
 summary: "Beleuchtet die Architekturprinzipien hinter einem günstigen, statischen Zero-Trust-Dokumentations-Hub für ein Ein-Personen-Indie-Studio in Deutschland – mit klarer Trennung zwischen rein internen Unternehmensdaten und kollaborationstauglichen Engineering-Standards."
 project: "Grumpy Git Games"

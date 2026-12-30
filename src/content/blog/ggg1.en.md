@@ -2,7 +2,7 @@
 id: ggg1
 title: "🏛️ Preparing a One-Person Studio in Germany: Simple, Secure Documentation Without Enterprise Bloat"
 seoTitle: "Preparing a One Person Studio in Germany Simple Secure Documentation Without Enterprise Bloat"
-date: "2027-01-04"
+date: "2027-01-11"
 category: "Software Engineering"
 summary: "Explores the architectural principles behind building a low-cost, static, zero-trust documentation hub for a one-person indie studio in Germany—separating owner-only governance from collaborator-safe engineering standards without fragile SaaS sprawl."
 project: "Grumpy Git Games"

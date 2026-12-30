@@ -2,7 +2,7 @@
 id: ashlar3
 title: "🔐 Ruhiges mandantenfähiges RBAC: Vertrauliche Boards, eigene Felder & Schutz vor Rechteeskalation"
 seoTitle: "Ruhiges mandantenfaehiges RBAC Vertrauliche Boards eigene Felder und Schutz vor Rechteeskalation"
-date: "2027-01-22"
+date: "2027-01-29"
 category: "Software Engineering"
 summary: "Beschreibt Ashlar PM Meilensteine 3 und 4 – Organisationen, Teams, vertrauliche HR-sichere Boards, benutzerdefinierte Kartentypen und Felder, Subtasks – sowie zwei echte RBAC-Sicherheitslücken, die geschlossen wurden: Fail-Open-Team-Löschung und indirekte Admin-Selbsterhöhung."
 project: "Ashlar PM"

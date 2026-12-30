@@ -2,7 +2,7 @@
 id: learnrust2
 title: "🔐 Rust sicher in einer statischen Seite ausführen: Playground-Fallback, strenge CSP & abhängigkeitsfreier D1-Sync"
 seoTitle: "Rust sicher in einer statischen Seite ausfuehren Playground Fallback strenge CSP und abhaengigkeitsfreier D1 Sync"
-date: "2027-02-08"
+date: "2027-01-04"
 category: "Software Engineering"
 summary: "Einblick in die Laufzeit- und Sicherheitsarchitektur von learnrust.maxheinze.com: duale Ausführung per lokalem rustc oder Rust Playground API, stderr-Trennung, strenge CSP-Header und optionaler Sync mit Cloudflare Pages Functions + D1 sowie Web Crypto PBKDF2-SHA256."
 project: "LearnRust"
@@ -94,3 +94,5 @@ Selbst für ein optionales Lernfortschritts-Konto hält sich `lib/cf-auth.js` mi
 ## Fazit
 
 LearnRust zeigt, dass man weder ein schweres Framework noch einen Container-Cluster oder einen SaaS-Auth-Dienst braucht, um ein wirklich nützliches Entwickler-Tool auszuliefern. Ein paar sauber strukturierte statische Dateien, respektvolle Nutzung der Rust Playground API, strenge Header und ein winziges optionales D1-Backend halten die Wartung nahe null – und geben Lernenden einen ruhigen Ort, um sich mit dem Borrow Checker anzulegen.
+
+Im nächsten Beitrag geht es wieder kurz zurück zu **Achi** für den finalen Pre-Launch-Sprint – rund um App-Store-Compliance, neustartsicheres Ad-Pacing und den Schritt hin zu einem Ein-Personen-Indie-Studio in Deutschland.

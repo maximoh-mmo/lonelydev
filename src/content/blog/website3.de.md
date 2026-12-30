@@ -2,7 +2,7 @@
 id: website3
 title: "⏱️ Wenn GitHub Actions Cron 12 Stunden zu spät läuft: Migration zeitgesteuerter Static-Builds auf Cloudflare Workers"
 seoTitle: "Wenn GitHub Actions Cron 12 Stunden zu spaet laeuft Migration zeitgesteuerter Static Builds auf Cloudflare Workers"
-date: "2027-02-01"
+date: "2027-02-08"
 category: "Software Engineering"
 summary: "Analysiert, warum die geplanten GitHub-Actions-Deploys von maxheinze.com selbst bei krummen Minuten-Offsets 8–12 Stunden zu spät liefen, ersetzt den Workflow durch einen reinen Cron-Cloudflare-Worker und dokumentiert zwei tückische Cloudflare-Fallen."
 project: "Portfolio"

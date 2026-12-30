@@ -2,7 +2,7 @@
 id: ashlar3
 title: "🔐 Calm Multi-Tenant RBAC: Confidential Boards, Custom Fields & Blocking Privilege Escalation"
 seoTitle: "Calm Multi Tenant RBAC Confidential Boards Custom Fields and Blocking Privilege Escalation"
-date: "2027-01-22"
+date: "2027-01-29"
 category: "Software Engineering"
 summary: "Details Ashlar PM Milestones 3 and 4—multi-user organizations, teams, confidential HR-safe boards, custom item types and fields, subtasks—and two real RBAC security edge cases closed before merge: fail-open team deletion and indirect admin self-escalation."
 project: "Ashlar PM"

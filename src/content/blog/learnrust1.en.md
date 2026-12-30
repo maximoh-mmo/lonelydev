@@ -2,7 +2,7 @@
 id: learnrust1
 title: "🦀 Building LearnRust: A Zero-Dependency Interactive Rust Course with Dual-Mode Walkthroughs"
 seoTitle: "Building LearnRust A Zero Dependency Interactive Rust Course with Dual Mode Walkthroughs"
-date: "2027-02-05"
+date: "2027-01-01"
 category: "Software Engineering"
 summary: "Introduces learnrust.maxheinze.com—a zero-dependency interactive Rust learning platform mirroring The Book plus an Async Rust bonus chapter, with 21 chapters, 112 collapsible beginner walkthroughs, 84 quizzes, 44 Coding Lab tasks, and 5 milestone tests."
 project: "LearnRust"

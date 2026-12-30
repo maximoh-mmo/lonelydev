@@ -2,7 +2,7 @@
 id: ggg3
 title: "🧾 Indie Dev Meets GoBD & E-Rechnung: Engineering Principles Behind a Simple, Auditable German Studio Back-Office"
 seoTitle: "Indie Dev Meets GoBD and E Rechnung Engineering Principles Behind a Simple Auditable German Studio Back Office"
-date: "2027-01-11"
+date: "2027-01-18"
 category: "Software Engineering"
 summary: "Discusses the high-level engineering principles behind building a lean, GoBD-conscious studio back-office for a one-person German game studio—atomic ledger writes, XRechnung e-invoicing, multi-storefront payout normalization, and verifiable year-end audit archives."
 project: "Grumpy Git Games"

@@ -2,7 +2,7 @@
 id: ggg2
 title: "🎨 Zero-CLI-3D-Asset-Pipelines für kleine Teams: Blender- & Substance-Painter-Übergaben automatisieren"
 seoTitle: "Zero CLI 3D Asset Pipelines fuer kleine Teams Blender und Substance Painter Uebergaben automatisieren"
-date: "2027-01-08"
+date: "2027-01-15"
 category: "Software Engineering"
 summary: "Teilt die übergeordnete Architektur einer 3D-Asset-Pipeline für kleine Studios – gemeinsame Validierungsregeln verpackt in ein Zero-CLI-Blender-Add-on, ein Substance-Painter-Export-Plugin, deterministische Texturordner je Material und 1-Klick-Installer."
 project: "Grumpy Git Games"

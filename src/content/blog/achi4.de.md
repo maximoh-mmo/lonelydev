@@ -2,7 +2,7 @@
 id: achi4
 title: "📱 Bereit für den Release: App-Store-Compliance, neustartsicheres Ad-Pacing & Vorbereitung eines Solo-Studios in Deutschland"
 seoTitle: "Bereit fuer den Release App Store Compliance neustartsicheres Ad Pacing und Vorbereitung eines Solo Studios in Deutschland"
-date: "2027-01-01"
+date: "2027-01-08"
 category: "Game Dev"
 summary: "Begleitet den finalen Engineering-Sprint, der Achi vom spielbaren Prototyp zum store-fähigen Mobile-Build macht – Offline-Pflichtangaben, IAP-Wiederherstellung, neustartsicheres Ad-Pacing, responsives Querformat-Reflow und den Aufbau eines Ein-Personen-Indie-Studios in Deutschland."
 project: "Achi"

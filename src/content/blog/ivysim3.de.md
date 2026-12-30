@@ -84,4 +84,4 @@ In der Windows-CI kompiliert `godot-cpp` gegen die statische C-Runtime (`/MT`), 
 
 ## Ausblick
 
-Nachdem **Ivy Sim** als sauberes, offenes C++17-Godot-Addon verpackt ist, kehrt der nächste Beitrag noch einmal kurz zu **Achi** zurück – für den finalen Pre-Launch-Sprint rund um App-Store-Compliance, neustartsicheres Ad-Pacing und den Schritt hin zu einem Ein-Personen-Indie-Studio in Deutschland.
+Nachdem **Ivy Sim** als sauberes, offenes C++17-Godot-Addon verpackt ist, machen die nächsten beiden Beiträge einen kurzen Abstecher zu **[LearnRust](https://learnrust.maxheinze.com)** – einer abhängigkeitsfreien, interaktiven Rust-Lernplattform, die auf jedem Gerät auch ohne lokales `rustc` läuft –, bevor es zurück zu **Achi** für den finalen Pre-Launch-Sprint geht.

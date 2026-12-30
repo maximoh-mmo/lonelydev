@@ -2,7 +2,7 @@
 id: ashlar1
 title: "🦀 Building Ashlar PM in Rust: Multi-Tenant Kanban, Argon2id Auth & Transactional Feedback Triage"
 seoTitle: "Building Ashlar PM in Rust Multi Tenant Kanban Argon2id Auth and Transactional Feedback Triage"
-date: "2027-01-15"
+date: "2027-01-22"
 category: "Software Engineering"
 summary: "Introduces Ashlar PM—a self-hosted, multi-tenant project management and feedback triage platform built in Rust (Axum + SQLx + PostgreSQL) and React—covering single-binary SPA serving, blocking-safe Argon2id auth, hashed session cookies, and transactional Kanban workflows."
 project: "Ashlar PM"

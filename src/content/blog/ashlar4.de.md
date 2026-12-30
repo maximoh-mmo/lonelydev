@@ -2,7 +2,7 @@
 id: ashlar4
 title: "📎 Unveränderliche Kommunikations-Audit-Logs & selbst gehostete Dateianhänge in Rust"
 seoTitle: "Unveraenderliche Kommunikations Audit Logs und selbst gehostete Dateianhaenge in Rust"
-date: "2027-01-25"
+date: "2027-02-01"
 category: "Software Engineering"
 summary: "Zerlegt Ashlar PM Meilenstein 5: Append-Only-Audit-Trails für Kommentare und Board-Notizen, zugriffsgefilterte @mentions, ein Path-Traversal-sicheres LocalFsStorage-Anhangs-Backend und kompensierendes Rollback bei fehlgeschlagenen Uploads."
 project: "Ashlar PM"

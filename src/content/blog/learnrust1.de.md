@@ -2,7 +2,7 @@
 id: learnrust1
 title: "🦀 LearnRust bauen: Ein abhängigkeitsfreier, interaktiver Rust-Kurs mit Dual-Mode-Walkthroughs"
 seoTitle: "LearnRust bauen Ein abhaengigkeitsfreier interaktiver Rust Kurs mit Dual Mode Walkthroughs"
-date: "2027-02-05"
+date: "2027-01-01"
 category: "Software Engineering"
 summary: "Stellt learnrust.maxheinze.com vor – eine abhängigkeitsfreie interaktive Rust-Lernplattform nach dem Aufbau von The Book plus Bonus-Kapitel zu Async Rust, mit 21 Kapiteln, 112 einklappbaren Einsteiger-Walkthroughs, 84 Quizfragen, 44 Coding-Lab-Aufgaben und 5 Meilenstein-Tests."
 project: "LearnRust"

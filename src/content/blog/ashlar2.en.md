@@ -2,7 +2,7 @@
 id: ashlar2
 title: "📈 Sprints, Dependency-Free SVG Burndown Charts & Hardened Public Intake Rate Limiting"
 seoTitle: "Sprints Dependency Free SVG Burndown Charts and Hardened Public Intake Rate Limiting"
-date: "2027-01-18"
+date: "2027-01-25"
 category: "Software Engineering"
 summary: "Explores Ashlar PM Milestone 2: transactional sprint burndown snapshots, a zero-dependency React SVG burndown chart, token-scoped external feedback intake, an opt-in local demo sandbox, and hardening against X-Forwarded-For rate-limit spoofing."
 project: "Ashlar PM"
