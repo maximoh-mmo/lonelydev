@@ -1,6 +1,8 @@
 import { visiblePosts } from './post-visibility.js';
 
 export const allPosts = [
+  { id: 'learnrust2', date: '2027-02-08', status: 'scheduled' },
+  { id: 'learnrust1', date: '2027-02-05', status: 'scheduled' },
   { id: 'website3', date: '2027-02-01', status: 'scheduled' },
   { id: 'ashlar5', date: '2027-01-29', status: 'scheduled' },
   { id: 'ashlar4', date: '2027-01-25', status: 'scheduled' },
